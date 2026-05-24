@@ -1,0 +1,19 @@
+Metric,Value
+Total Files,539
+Total Directories,78
+Total Size (bytes),27400815
+
+Extension,Count
+no-extension,30
+.ts,265
+.cmd,9
+.ps1,9
+.json,50
+.js,95
+.md,32
+.mjs,8
+.map,34
+.mts,2
+.txt,2
+.csv,1
+.xml,2
